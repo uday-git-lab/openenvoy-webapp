@@ -123,6 +123,9 @@ systemctl restart "${APP_NAME}.service"
 echo "=== Configuring NGINX reverse proxy on port 80 ==="
 
 # Remove default config if present
+
+sudo amazon-linux-extras install nginx1
+
 if [ -f /etc/nginx/conf.d/default.conf ]; then
   rm -f /etc/nginx/conf.d/default.conf
 fi
